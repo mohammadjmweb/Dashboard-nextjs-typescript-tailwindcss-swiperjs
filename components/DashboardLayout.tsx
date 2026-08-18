@@ -2,6 +2,7 @@
 
 import Header from "@/components/Header";
 import Sidebar from "@/components/Sidebar";
+import Footer from "@/components/Footer";
 
 interface DashboardLayoutProps {
   children: React.ReactNode;
@@ -12,16 +13,17 @@ export default function DashboardLayout({
 }: DashboardLayoutProps) {
   return (
     <div className="min-h-screen bg-gray-100 dark:bg-black">
-      {/* Sidebar */}
       <Sidebar />
 
-      {/* Header */}
-      <Header />
+      <div className="flex min-h-screen flex-col">
+        <Header />
 
-      {/* Main Content */}
-      <main className="min-h-screen">
-        {children}
-      </main>
+        <main className="flex-1">
+          {children}
+        </main>
+
+        <Footer />
+      </div>
     </div>
   );
 }
