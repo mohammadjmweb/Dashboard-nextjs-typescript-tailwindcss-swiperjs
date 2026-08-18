@@ -3,6 +3,7 @@
 import Header from "@/components/Header";
 import Sidebar from "@/components/Sidebar";
 import Footer from "@/components/Footer";
+import ScrollToTop from "@/components/ScrollToTop";
 
 interface DashboardLayoutProps {
   children: React.ReactNode;
@@ -24,6 +25,8 @@ export default function DashboardLayout({
 
         <Footer />
       </div>
+
+      <ScrollToTop />
     </div>
   );
 }
